@@ -1,4 +1,4 @@
-**Liad Kashanovsky, Ember ToDo List App - Quick Starter **
+**Liad Kashanovsky, Ember ToDo List App - Quick Starter**
 
 Video Screen Cast of **Ember ToDo List App, Ember Inspector, SQlite Database Console**:
 **https://youtu.be/0MdVnllu9ec**
